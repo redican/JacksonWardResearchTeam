@@ -48,22 +48,71 @@
       <h1 class="section-title">Second Street: The Stories of the Deuce</h1>
       <p class="section-intro">Telling the story of Jackson Ward through the rise, fall, and continued revitalization of its cultural main street.</p>
 
-      <div class="prose">
-        <p>For decades, Second Street was the cultural hub of Jackson Ward, the commercial and entertainment spine that gave the neighborhood its life and its reputation. The 2026 research takes a single street as its lens, arguing that the larger story of Jackson Ward, its flourishing, its decline, and its ongoing revival, can be read in the history of this one corridor.</p>
-        <p>The project traces Second Street across three chapters: its <strong>rise</strong> as a center of Black business and culture, its <strong>fall</strong> amid disinvestment and the disruptions of the twentieth century, and its <strong>continued revitalization</strong> as the community works to reclaim and reinterpret it today.</p>
-        <p>Over the summer of 2026, student researchers and interns conducted historical research, data collection, mapping, and fieldwork along the corridor. <!-- TODO: add 2-3 sentences on the main activities and what they produced. --></p>
-      </div>
-
-      <div class="note">
-        <strong>In progress</strong>
+      <div class="embed">
+        <div class="embed-frame">
+          <iframe
+            src="https://redican.github.io/SecondStreetApplication/jackson_ward_maplibre_v10.html"
+            width="100%"
+            height="900"
+            style="border: none;"
+            title="The Deuce and Detours Interactive Map">
+          </iframe>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section-alt">
     <div class="container">
+      <span class="eyebrow">About the Project</span>
+      <h2 class="section-title">Overview</h2>
+      <div class="prose">
+        <p>The underlying goal of this project was to explore how Second Street, known as "The Deuce," changed over time. The story begins with the street's origins and its rise into a center of Black capitalism and a hub for Black entertainment and the arts. It then follows the street through disinvestment and the disconnection caused by the interstate, which separated Second Street from the rest of the neighborhood. The project ends with the street's present, a period of continued revitalization.</p>
+        <p>This summer's project goal was to capture that history and to give people opportunities to engage with the street.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <span class="eyebrow">Who Made It</span>
+      <h2 class="section-title">Leadership &amp; Support</h2>
+      <div class="prose">
+        <p>The project was led by Dr. Kyle Redican, Janis Allen, and Verenda Cobbs. It engaged five undergraduate students from the University of Richmond and Virginia Commonwealth University.</p>
+        <p>The work was supported by the VCU Honors College, VCU's Undergraduate Research and Creative Inquiry program, the VCU Department of History, and the University of Richmond School of Arts &amp; Sciences.</p>
+        <p>Partners included MapRVA, Yesterday's Richmond, the Richmond Public Library Memory Lab, the Black History Museum and Cultural Center of Virginia, and the City of Richmond Planning Office.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container">
+      <span class="eyebrow">How It Was Done</span>
+      <h2 class="section-title">Methodology</h2>
+      <div class="prose">
+        <p>The team collected every address on Second Street for each five-year period. Each address was then classified at two levels of detail: a building type (commercial, institutional, residential, mixed-use, or other) and a specific use, such as restaurant, grocery, or auto services.</p>
+        <p>To place those addresses on the street, the team georeferenced old maps, including Sanborn maps, city planning maps, and a Baist atlas map, and digitized each parcel. The address records were then joined to the parcels.</p>
+        <p>Parcels for each period were exported from ArcGIS Pro as GeoJSON, and the team built the web application on top of them, with ArcGIS base maps. The application includes historical photographs from MapRVA's Yesterday's Richmond project and a timeline for each period.</p>
+        <!-- TODO: add the analysis methods once the analysis is complete. -->
+      </div>
+
+      <div class="stats" style="margin-top:36px">
+        <div class="stat"><div class="num">5</div><div class="label">Undergraduate students</div></div>
+        <div class="stat"><div class="num">1880</div><div class="label">Earliest city directory year digitized</div></div>
+        <div class="stat"><div class="num">48</div><div class="label">Businesses on the corridor by 1950</div></div>
+        <div class="stat"><div class="num">3</div><div class="label">Partner institutions</div></div>
+      </div>
+
+      <figure class="figure" style="margin-top:40px">
+        <!-- TODO: add a figure from the methods (locator map, parcel map, or directory scan) with a caption. -->
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
       <span class="eyebrow">The Arc of a Street</span>
-      <h2 class="section-title">Rise, Fall &amp; Revitalization</h2>
+      <h2 class="section-title">Timeline: Rise, Fall &amp; Revitalization</h2>
       <div class="prose">
         <h3>The Rise</h3>
         <p>How Second Street grew into the cultural and commercial center of Jackson Ward, the businesses, theaters, and institutions that lined it, and the people who made it thrive.</p>
@@ -78,45 +127,20 @@
     </div>
   </section>
 
-  <section>
+  <section class="section-alt">
     <div class="container">
-      <span class="eyebrow">How It Was Done</span>
-      <h2 class="section-title">Methodology</h2>
+      <span class="eyebrow">What Came Out of It</span>
+      <h2 class="section-title">Results</h2>
       <div class="prose">
-        <p>The team digitized city directories dating back to 1880. For each address, the directory records list the occupant, a first-level building classification (commercial, institutional, residential, mixed-use, or other), and a second-level detail on how the space was used.</p>
-        <p>To place those records on the street, the team georeferenced historical Sanborn and city planning maps, digitized each parcel, and joined the directory entries to parcels by address. Parcels for each era were exported from ArcGIS Pro as GeoJSON, and the application was built with HTML for structure, CSS for styling, and JavaScript for behavior. Historical photographs came from the MapRVA Yesterday's Richmond project.</p>
-        <p>The work was developed with the Historic Jackson Ward Association, and prototypes were brought back to HJWA and community members for feedback. <!-- TODO: confirm the public launch. The poster said the app would launch at the 2nd Street Festival in October 2026. --></p>
-      </div>
-
-      <div class="stats" style="margin-top:36px">
-        <div class="stat"><div class="num">5</div><div class="label">Student researchers and interns</div></div>
-        <div class="stat"><div class="num">1880</div><div class="label">Earliest city directory year digitized</div></div>
-        <div class="stat"><div class="num">48</div><div class="label">Businesses on the corridor by 1950</div></div>
-        <div class="stat"><div class="num">3</div><div class="label">Partner institutions</div></div>
+        <p>The application was presented at the 2nd Street Festival 2026.</p>
+        <!-- TODO: describe how the application was received at the festival and what people used it for. -->
       </div>
 
       <figure class="figure" style="margin-top:40px">
-        <!-- TODO: add a figure from the methods poster (locator map, parcel map, or directory scan) with a caption. -->
+        <!-- TODO: add a photo of the application being presented at the 2nd Street Festival 2026, with a caption. -->
       </figure>
-    </div>
-  </section>
 
-  <section class="section-alt">
-    <div class="container">
-      <span class="eyebrow">Interactive</span>
-      <h2 class="section-title">The Second Street Kiosk</h2>
-      <p class="section-intro">An interactive kiosk developed for this project.</p>
-      <div class="embed">
-        <div class="embed-frame">
-          <iframe
-            src="https://redican.github.io/SecondStreetApplication/jackson_ward_maplibre_v10.html"
-            width="100%"
-            height="900"
-            style="border: none;"
-            title="The Deuce and Detours Interactive Map">
-          </iframe>
-        </div>
-      </div>
+      <!-- TODO: add the analysis and its results once the analysis is complete. -->
     </div>
   </section>
 
@@ -171,7 +195,15 @@
           <a class="btn" href="#" target="_blank" rel="noopener">Open full PDF</a>
         </div>
       </div>
-      <!-- TODO: duplicate the poster block for each additional student poster. -->
+
+      <div class="poster" style="margin-top:26px">
+        <!-- TODO: add poster image, e.g. images/2026/poster-3.png, with alt text. -->
+        <div class="poster-bar">
+          <p><strong>Poster 3: [Title].</strong> [Student names]. [One or two sentence summary.]</p>
+          <!-- TODO: add PDF link or remove the button. -->
+          <a class="btn" href="#" target="_blank" rel="noopener">Open full PDF</a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -226,10 +258,6 @@
       <p class="copyright">&copy; 2026 Jackson Ward Research &middot; Dr. Kyle Redican</p>
     </div>
   </footer>
-  <script src="js/main.js"></script>
-</body>
-</html>
-
   <script src="js/main.js"></script>
 </body>
 </html>
