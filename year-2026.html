@@ -83,17 +83,20 @@
       <span class="eyebrow">How It Was Done</span>
       <h2 class="section-title">Methodology</h2>
       <div class="prose">
-        <!-- TODO: describe the historical research, data collection, mapping, and fieldwork methods. -->
-        <p>Student researchers and interns combined archival research, data collection, and mapping with fieldwork on the street itself.</p>
+        <p>The team digitized city directories dating back to 1880. For each address, the directory records list the occupant, a first-level building classification (commercial, institutional, residential, mixed-use, or other), and a second-level detail on how the space was used.</p>
+        <p>To place those records on the street, the team georeferenced historical Sanborn and city planning maps, digitized each parcel, and joined the directory entries to parcels by address. Parcels for each era were exported from ArcGIS Pro as GeoJSON, and the application was built with HTML for structure, CSS for styling, and JavaScript for behavior. Historical photographs came from the MapRVA Yesterday's Richmond project.</p>
+        <p>The work was developed with the Historic Jackson Ward Association, and prototypes were brought back to HJWA and community members for feedback. <!-- TODO: confirm the public launch. The poster said the app would launch at the 2nd Street Festival in October 2026. --></p>
       </div>
 
       <div class="stats" style="margin-top:36px">
         <div class="stat"><div class="num">5</div><div class="label">Student researchers and interns</div></div>
-        <!-- TODO: add remaining stats (for example, archives consulted, sites mapped, or collection days). -->
+        <div class="stat"><div class="num">1880</div><div class="label">Earliest city directory year digitized</div></div>
+        <div class="stat"><div class="num">48</div><div class="label">Businesses on the corridor by 1950</div></div>
+        <div class="stat"><div class="num">3</div><div class="label">Partner institutions</div></div>
       </div>
 
       <figure class="figure" style="margin-top:40px">
-        <!-- TODO: add a map or figure from the 2026 work, with a caption. -->
+        <!-- TODO: add a figure from the methods poster (locator map, parcel map, or directory scan) with a caption. -->
       </figure>
     </div>
   </section>
@@ -108,7 +111,7 @@
           <iframe
             src="https://redican.github.io/SecondStreetApplication/jackson_ward_maplibre_v10.html"
             width="100%"
-            height="600"
+            height="900"
             style="border: none;"
             title="The Deuce and Detours Interactive Map">
           </iframe>
@@ -144,13 +147,18 @@
     <div class="container">
       <span class="eyebrow">Student Work</span>
       <h2 class="section-title">Posters</h2>
-      <!-- TODO: add a sentence or list of where the posters were presented, if applicable. -->
+      <p class="section-intro" style="margin-bottom:18px;">This work was presented at:</p>
+      <ul class="arrow-list" style="max-width:640px; margin:0 auto 40px;">
+        <li>2026 Virginia Association of Mapping and Land Information Systems (VAMLIS) GeoCon;</li>
+        <li>2026 Southeastern Division of the American Association of Geographers (SEDAAG) Annual Meeting; and</li>
+        <li>2027 American Association of Geographers (AAG) Annual Meeting.</li>
+      </ul>
 
       <div class="poster">
         <!-- TODO: add poster image, e.g. images/2026/poster-1.png, with alt text. -->
         <div class="poster-bar">
-          <p><strong>Poster 1: [Title].</strong> [Student names]. [One or two sentence summary.]</p>
-          <!-- TODO: add PDF link, e.g. files/jackson-ward-2026-poster-1.pdf, or remove the button. -->
+          <p><strong>Poster 1: The Deuce and Detours: 2nd Street's Journey.</strong> Anna Krzyzanowski, Ekram Bamud, Donovan Murray, Basil Forrest, Priscilla Okobea Arko, Janis Allen, and Kyle Redican. Traces the history of 2nd Street and the methods behind the web application that maps its businesses and buildings across eras.</p>
+          <!-- TODO: upload the PDF to files/ (e.g. files/jackson-ward-2026-poster-1.pdf) and point this link to it, or remove the button. -->
           <a class="btn" href="#" target="_blank" rel="noopener">Open full PDF</a>
         </div>
       </div>
@@ -221,7 +229,6 @@
   <script src="js/main.js"></script>
 </body>
 </html>
-
 
   <script src="js/main.js"></script>
 </body>
